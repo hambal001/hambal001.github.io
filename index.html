@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ambali Abdulrahman Abdulmuiz | Software Engineer</title>
+<meta name="description" content="Portfolio of Ambali Abdulrahman Abdulmuiz: software engineer working in Python, JavaScript and SQL. Lagos, Nigeria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#F6F4EE;--ink:#14201C;--muted:#3E4A45;--line:#DAD6CA;--accent:#17694E;--card:#FFFFFF;--mint:#7FD1B0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+header .wrap{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px;font-weight:500}
+nav a{color:var(--ink)}
+.hero{padding-top:72px;padding-bottom:88px;display:flex;flex-direction:column;gap:28px}
+.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.hero-text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:28px}
+.eyebrow{margin:0;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-weight:700;font-size:clamp(40px,7vw,76px);line-height:1.04;letter-spacing:-.02em}
+.lead{margin:0;max-width:680px;font-size:20px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:8px;font-weight:600;font-size:16px}
+.btn:hover{text-decoration:none;opacity:.9}
+.btn-solid{background:var(--ink);color:var(--ground)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.portrait{flex:0 1 340px;width:340px;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:24px;border:1px solid var(--line)}
+.facts{display:flex;flex-wrap:wrap;gap:40px;padding-top:24px;border-top:1px solid var(--line);margin-top:8px}
+.fact b{display:block;font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700}
+.fact span{font-size:14px;color:var(--muted)}
+.section-title{font-weight:700;font-size:36px;letter-spacing:-.01em}
+.projects{padding-top:24px;padding-bottom:96px;display:flex;flex-direction:column;gap:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.stack{margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-weight:600;font-size:22px;line-height:1.25}
+.card p{margin:0;font-size:16px;color:var(--muted)}
+.card .grow{flex-grow:1}
+.card .more{font-weight:600;font-size:15px}
+.card .note{font-size:14px}
+.dark{background:var(--ink);color:var(--ground)}
+.dark .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:40px}
+.job{display:flex;flex-wrap:wrap;gap:8px 40px;padding:28px 0;border-top:1px solid #3A4A44}
+.when{flex:0 0 200px;font-size:15px;font-weight:600;color:var(--mint)}
+.job-body{flex:1 1 360px;min-width:0}
+.job h3{font-weight:600;font-size:20px}
+.org{margin:2px 0 10px;font-size:15px;color:#C9D3CE}
+.detail{margin:0;font-size:16px;color:#E4E9E6}
+.skills{padding-top:96px;padding-bottom:96px;display:flex;flex-direction:column;gap:32px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.skill{border-top:3px solid var(--accent);padding-top:16px}
+.skill h3{margin:0 0 8px;font-weight:600;font-size:18px}
+.skill p{margin:0;font-size:16px;color:var(--muted)}
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:48px 32px;display:flex;flex-direction:column;gap:20px;margin-bottom:96px}
+.contact-box p{margin:0;max-width:620px;font-size:18px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:16px;font-weight:600}
+footer .wrap{padding-bottom:40px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a class="brand" href="#top">Abdulrahman</a>
+<nav aria-label="Sections">
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<div class="hero-row">
+<div class="hero-text">
+<p class="eyebrow">Software engineer · Lagos, Nigeria</p>
+<h1>Ambali Abdulrahman Abdulmuiz</h1>
+<p class="lead">I build working systems end to end in Python, JavaScript and SQL. First Class Computer Science graduate, with a maintenance management system for a Nigerian Air Force unit and Python data pipelines with CI behind me.</p>
+<div class="btns">
+<a class="btn btn-solid" href="https://github.com/hambal001">View my GitHub</a>
+<a class="btn btn-line" href="mailto:abdulrahmanabdulmuiz004@gmail.com">Email me</a>
+</div>
+</div>
+<img class="portrait" src="profile.jpg" alt="Portrait of Ambali Abdulrahman Abdulmuiz">
+</div>
+<div class="facts">
+<div class="fact"><b>First Class</b><span>B.Sc. Computer Science, AFIT</span></div>
+<div class="fact"><b>3rd of 22</b><span>Nigerian Air Force R&amp;D projects</span></div>
+<div class="fact"><b>Python · JS · SQL</b><span>Core stack</span></div>
+</div>
+</section>
+
+<section id="projects" class="wrap projects">
+<h2 class="section-title">Selected projects</h2>
+<div class="grid">
+<article class="card">
+<p class="stack">Node.js · React Native · Python</p>
+<h3>Aircraft Maintenance Management System</h3>
+<p class="grow">Built solo for the 107 AMG Logistics Wing, Nigerian Air Force. Replaced manual maintenance tracking and whiteboard records of landings and sorties with one system reachable from every device on the unit network, plus a Python PDF indexer that finds the right manual for a given fault. Placed 3rd of 22 R&amp;D projects.</p>
+<p class="note">Built for a military unit, so no public repository.</p>
+</article>
+<article class="card">
+<p class="stack">Python · SQLAlchemy · GitHub Actions</p>
+<h3>weather-etl</h3>
+<p class="grow">A Python ETL pipeline that stores its data through SQLAlchemy, with automated builds on GitHub Actions.</p>
+<a class="more" href="https://github.com/hambal001/weather-etl">View on GitHub →</a>
+</article>
+<article class="card">
+<p class="stack">SQL · Star schema · Data quality</p>
+<h3>membership-warehouse</h3>
+<p class="grow">A star-schema warehouse with SQL marts and automated data-quality checks, built on synthetic data, with passing CI.</p>
+<a class="more" href="https://github.com/hambal001/membership-warehouse">View on GitHub →</a>
+</article>
+<article class="card">
+<p class="stack">Python · Claude API · Streamlit</p>
+<h3>LLM Feedback Analyzer</h3>
+<p class="grow">Classifies customer feedback by sentiment, topic and urgency, with a keyword baseline and an evaluation script to measure the LLM against it. Includes a data-cleaning module for deduplication, PII redaction and category standardisation.</p>
+<a class="more" href="https://github.com/hambal001">See my GitHub →</a>
+</article>
+<article class="card">
+<p class="stack">Python · GitHub Actions</p>
+<h3>Job Finder</h3>
+<p class="grow">A scheduled daily run that finds graduate and data roles and emails me a digest, so I spend my time applying instead of searching.</p>
+<a class="more" href="https://github.com/hambal001">See my GitHub →</a>
+</article>
+<article class="card">
+<p class="stack">Google Sheets · Apps Script</p>
+<h3>Operations tools for 107 AMG</h3>
+<p class="grow">A QR-code gym membership checker and an Officers' Mess drinks inventory and finance system, designed for real day-to-day use at the unit.</p>
+<p class="note">Internal tools for a military unit.</p>
+</article>
+</div>
+</section>
+
+<section id="experience" class="dark">
+<div class="wrap">
+<h2 class="section-title">Experience</h2>
+<div>
+<div class="job">
+<div class="when">2026</div>
+<div class="job-body">
+<h3>Corpers' Liaison Officer (NYSC)</h3>
+<p class="org">107 Air Maritime Group, Nigerian Air Force, Benin City</p>
+<p class="detail">Designed and built the aircraft maintenance software for the Logistics Wing R&amp;D, and set up a physical Linux file server for storing and accessing files across the unit network.</p>
+</div>
+</div>
+<div class="job">
+<div class="when">May – Jul 2025</div>
+<div class="job-body">
+<h3>Data Analysis Intern</h3>
+<p class="org">Kaduna Electric</p>
+<p class="detail">Cleaned and analysed datasets and built data visualizations.</p>
+</div>
+</div>
+<div class="job">
+<div class="when">Sep – Dec 2024</div>
+<div class="job-body">
+<h3>IT Support Intern (SIWES)</h3>
+<p class="org">Lagos State Printing Corporation</p>
+<p class="detail">Helped set up networks in new buildings with access points and switches, installed and configured CCTV, and troubleshot PC and printer connections.</p>
+</div>
+</div>
+<div class="job">
+<div class="when">Dec 2023 – Jan 2024</div>
+<div class="job-body">
+<h3>Data Analysis Intern</h3>
+<p class="org">Lagos State Resident Registration Agency (LASRRA)</p>
+<p class="detail">Sorted a large dataset of ID cards per LGA, cleaned data, prepared reports and helped distribute cards from headquarters to LGA branches.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="wrap skills">
+<h2 class="section-title">Skills and certifications</h2>
+<div class="skill-grid">
+<div class="skill"><h3>Languages</h3><p>Python, JavaScript, SQL</p></div>
+<div class="skill"><h3>Frameworks and libraries</h3><p>Node.js, React Native, SQLAlchemy, Pandas, Streamlit</p></div>
+<div class="skill"><h3>Tools</h3><p>Git, GitHub, GitHub Actions, Linux (Ubuntu), Google Apps Script, Excel, Power BI</p></div>
+<div class="skill"><h3>AI</h3><p>Claude API for LLM classification and evaluation</p></div>
+<div class="skill"><h3>Certifications</h3><p>Data Science (3MTT / NITDA, 2026) · Level 3 NSQ Data Analysis with Python (2025) · Google Data Analytics Professional Certificate (2024)</p></div>
+</div>
+</section>
+
+<section id="contact" class="wrap">
+<div class="contact-box">
+<h2 class="section-title">Let's build something</h2>
+<p>Open to software, data and cloud roles, and to open-source collaboration. The quickest way to reach me is email.</p>
+<div class="links">
+<a href="mailto:abdulrahmanabdulmuiz004@gmail.com">abdulrahmanabdulmuiz004@gmail.com</a>
+<a href="https://github.com/hambal001">github.com/hambal001</a>
+<a href="https://linkedin.com/in/karahanbal">LinkedIn</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">Ikorodu, Lagos, Nigeria</div>
+</footer>
+
+</body>
+</html>
